@@ -27,7 +27,7 @@ Este projeto é uma aplicação web desenvolvida para apresentar minha trajetór
 - **Com o que foi construído:** Desenvolvido utilizando **HTML5** semântico e **CSS3** puro, com organização modular de estilos e versionamento via **Git** e **GitHub Desktop**.
 - **Por que foi construído:** Criado como desafio prático para consolidar conhecimentos em desenvolvimento front-end, design de interfaces e publicação web.
 
-🔗 **Acesse o projeto online:** [Clique aqui para visualizar o Portfólio](https://sofimota.github.io/seu-repositorio/)
+🔗 **Acesse o projeto online:** [Clique aqui para visualizar o Portfólio](https://github.com/sofimota/Portfolio)
 
 ---
 
